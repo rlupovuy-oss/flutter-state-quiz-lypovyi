@@ -9,7 +9,7 @@
 Перевірено з Flutter 3.24.5 / Dart 3.5.4. Потрібні Flutter SDK та Chrome або відповідний Android-пристрій.
 
 ```sh
-git clone <URL цього репозиторію>
+git clone https://github.com/rlupovuy-oss/flutter-state-quiz-lypovyi.git
 cd flutter-state-quiz-lypovyi
 flutter pub get
 flutter analyze
