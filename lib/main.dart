@@ -50,11 +50,11 @@ class QuizShell extends StatelessWidget {
         title: const Text('Вікторина'),
         actions: const [QuizProgressBadge()],
       ),
-      body: const SafeArea(
+      body: SafeArea(
         child: Center(
           child: ConstrainedBox(
-            constraints: BoxConstraints(maxWidth: 650),
-            child: QuizContent(),
+            constraints: const BoxConstraints(maxWidth: 650),
+            child: const QuizContent(),
           ),
         ),
       ),
