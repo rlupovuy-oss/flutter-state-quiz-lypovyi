@@ -1,0 +1,82 @@
+00:00 +0: loading ./test/quiz_test.dart
+00:00 +0: ./test/quiz_test.dart: immutable session validates selection and derives score
+00:00 +1: ./test/quiz_test.dart: selection, confirmation, score, mistakes and restart
+build: QuizApp
+00:00 +2: ./test/quiz_test.dart: selection, confirmation, score, mistakes and restart
+build: AppShell
+build: QuizContent
+00:00 +2: ./test/rebuild_test.dart: stage 2 local selection and inherited targeted rebuild evidence
+build: QuizApp
+00:00 +2: ./test/quiz_test.dart: selection, confirmation, score, mistakes and restart
+build: QuizProgressBadge
+00:00 +2: ./test/rebuild_test.dart: stage 2 local selection and inherited targeted rebuild evidence
+build: AppShell
+build: QuizContent
+build: QuizProgressBadge
+00:01 +2: ./test/quiz_test.dart: selection, confirmation, score, mistakes and restart
+build: QuizContent
+build: QuizContent
+build: QuizProgressBadge
+build: QuizContent
+build: QuizProgressBadge
+00:01 +2: ./test/rebuild_test.dart: stage 2 local selection and inherited targeted rebuild evidence
+=== ACTION: select option before confirmation ===
+00:01 +2: ./test/quiz_test.dart: selection, confirmation, score, mistakes and restart
+build: QuizContent
+00:01 +2: ./test/rebuild_test.dart: stage 2 local selection and inherited targeted rebuild evidence
+build: QuizContent
+00:01 +2: ./test/quiz_test.dart: selection, confirmation, score, mistakes and restart
+build: QuizContent
+build: QuizProgressBadge
+build: QuizContent
+build: QuizProgressBadge
+00:01 +2: ./test/rebuild_test.dart: stage 2 local selection and inherited targeted rebuild evidence
+=== ACTION: confirm answer ===
+build: QuizContent
+build: QuizProgressBadge
+00:01 +2: ./test/quiz_test.dart: selection, confirmation, score, mistakes and restart
+build: QuizContent
+build: QuizContent
+00:01 +2: ./test/rebuild_test.dart: stage 2 local selection and inherited targeted rebuild evidence
+=== ACTION: next question ===
+00:01 +2: ./test/quiz_test.dart: selection, confirmation, score, mistakes and restart
+build: QuizProgressBadge
+00:01 +2: ./test/rebuild_test.dart: stage 2 local selection and inherited targeted rebuild evidence
+build: QuizContent
+build: QuizProgressBadge
+00:01 +2: ./test/quiz_test.dart: selection, confirmation, score, mistakes and restart
+build: QuizContent
+build: QuizProgressBadge
+00:01 +2: ./test/rebuild_test.dart: stage 2 local selection and inherited targeted rebuild evidence
+=== END REBUILD EVIDENCE ===
+00:01 +2: ./test/quiz_test.dart: selection, confirmation, score, mistakes and restart
+build: QuizContent
+00:01 +3: ./test/quiz_test.dart: selection, confirmation, score, mistakes and restart
+build: QuizContent
+build: QuizProgressBadge
+build: QuizContent
+build: QuizProgressBadge
+build: QuizContent
+build: QuizContent
+build: QuizProgressBadge
+build: QuizContent
+build: QuizProgressBadge
+build: QuizContent
+build: QuizContent
+build: QuizProgressBadge
+build: QuizContent
+build: QuizProgressBadge
+build: QuizContent
+build: QuizContent
+build: QuizProgressBadge
+build: QuizContent
+build: QuizProgressBadge
+build: QuizContent
+build: QuizContent
+build: QuizProgressBadge
+build: QuizContent
+build: QuizResult
+build: QuizProgressBadge
+build: QuizContent
+build: QuizProgressBadge
+00:02 +4: All tests passed!

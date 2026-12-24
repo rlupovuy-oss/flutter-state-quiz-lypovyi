@@ -1,0 +1,1 @@
+stage1: 8 actual questions completed; result 7/8 (88%), mistakes=1, restarted to question 1 and score 0; no browser page errors.

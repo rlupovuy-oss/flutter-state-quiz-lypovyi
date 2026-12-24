@@ -1,0 +1,17 @@
+00:00 +0: loading ./test/rebuild_test.dart
+00:00 +0: model only notifies on state-changing operations
+00:00 +1: stage 2 local selection and inherited targeted rebuild evidence
+build: QuizApp
+build: AppShell
+build: QuizContent
+build: QuizProgressBadge
+=== ACTION: select option before confirmation ===
+build: QuizContent
+=== ACTION: confirm answer ===
+build: QuizContent
+build: QuizProgressBadge
+=== ACTION: next question ===
+build: QuizContent
+build: QuizProgressBadge
+=== END REBUILD EVIDENCE ===
+00:00 +2: All tests passed!
