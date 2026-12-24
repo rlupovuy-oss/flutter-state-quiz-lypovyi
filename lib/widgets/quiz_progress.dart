@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
-import '../state/quiz_session.dart';
+import '../state/quiz_scope.dart';
 
 class QuizProgressBadge extends StatelessWidget {
-  const QuizProgressBadge({super.key, required this.session});
-  final QuizSession session;
+  const QuizProgressBadge({super.key});
 
   @override
   Widget build(BuildContext context) {
     debugPrint('build: QuizProgressBadge');
+    final session = QuizScope.of(context).session;
     return Padding(
       padding: const EdgeInsets.only(right: 12),
       child: Column(

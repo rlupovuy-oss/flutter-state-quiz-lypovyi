@@ -1,19 +1,10 @@
 import 'package:flutter/material.dart';
 import '../models/questions.dart';
-import '../state/quiz_session.dart';
+import '../state/quiz_scope.dart';
 import '../widgets/quiz_result.dart';
 
 class QuizContent extends StatefulWidget {
-  const QuizContent(
-      {super.key,
-      required this.session,
-      required this.onConfirm,
-      required this.onNext,
-      required this.onRestart});
-  final QuizSession session;
-  final ValueChanged<int> onConfirm;
-  final VoidCallback onNext;
-  final VoidCallback onRestart;
+  const QuizContent({super.key});
 
   @override
   State<QuizContent> createState() => _QuizContentState();
@@ -25,14 +16,10 @@ class _QuizContentState extends State<QuizContent> {
   @override
   Widget build(BuildContext context) {
     debugPrint('build: QuizContent');
-    final session = widget.session;
+    final model = QuizScope.of(context);
+    final session = model.session;
     if (session.finished) {
-      return QuizResult(
-          session: session,
-          onRestart: () {
-            setState(() => _selected = null);
-            widget.onRestart();
-          });
+      return const QuizResult();
     }
 
     final q = questions[session.currentIndex];
@@ -127,11 +114,11 @@ class _QuizContentState extends State<QuizContent> {
           onPressed: reviewing
               ? () {
                   setState(() => _selected = null);
-                  widget.onNext();
+                  model.next();
                 }
               : _selected == null
                   ? null
-                  : () => widget.onConfirm(_selected!),
+                  : () => model.confirm(_selected!),
           child: Padding(
               padding: const EdgeInsets.symmetric(vertical: 13),
               child: Text(reviewing

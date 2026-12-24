@@ -1,15 +1,15 @@
 import 'package:flutter/material.dart';
 import '../models/questions.dart';
-import '../state/quiz_session.dart';
+import '../state/quiz_scope.dart';
 
 class QuizResult extends StatelessWidget {
-  const QuizResult({super.key, required this.session, required this.onRestart});
-  final QuizSession session;
-  final VoidCallback onRestart;
+  const QuizResult({super.key});
 
   @override
   Widget build(BuildContext context) {
     debugPrint('build: QuizResult');
+    final model = QuizScope.of(context);
+    final session = model.session;
     final colors = Theme.of(context).colorScheme;
     return ListView(
       padding: const EdgeInsets.all(20),
@@ -54,7 +54,7 @@ class QuizResult extends StatelessWidget {
         const SizedBox(height: 16),
         FilledButton.icon(
           key: const Key('restart'),
-          onPressed: onRestart,
+          onPressed: model.restart,
           icon: const Icon(Icons.restart_alt),
           label: const Text('Пройти ще раз'),
         ),
